@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+swift-worker/.build/
+.DS_Store
